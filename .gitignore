@@ -1,0 +1,9 @@
+# personal config and outputs never go to the public repo
+phd-app-config/
+*.secret
+*授权码*
+sent_log*.json
+__pycache__/
+*.aux
+*.log
+*.out

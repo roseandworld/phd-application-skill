@@ -1,0 +1,44 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,margin=1in]{geometry}
+\usepackage{xcolor}
+\usepackage{setspace}
+\usepackage[hidelinks]{hyperref}
+\setstretch{1.1}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.6em}
+
+% Only these two lines (and the school paragraph) change per school.
+\newcommand{\university}{<School Full Name>}
+\newcommand{\program}{<Program Name>}
+
+\newcommand{\proj}[1]{\textcolor{blue}{#1}}  % project names in blue, first mention only
+\newcommand{\todo}[1]{\textcolor{red}{[TODO: #1]}}
+
+\begin{document}
+
+\begin{center}
+{\large \textbf{Statement of Purpose}}\\[2pt]
+<Your Name> \quad|\quad \program, \university
+\end{center}
+
+% 1. Opening: one concrete personal observation -> research goal.
+<Opening paragraph.>
+
+% 2. Research origin: first experience -> its limitation -> current direction.
+<Origin paragraph.>
+
+% 3-5. Main projects: problem, approach, concrete numbers.
+In \proj{<Project A>}, <...>.
+
+<Project B paragraph.>
+
+% 6. PhD research plan: two directions, bold First / Second.
+\textbf{First}, I want to <...>. \textbf{Second}, I plan to <...>.
+
+% 7. School paragraph: the ONLY paragraph rewritten per school.
+At \university, <Professor X paper + linking sentence>. <Professor Y, different sentence pattern>. <Professor Z, different sentence pattern>.
+
+% 8. Closing: long-term goal, echo the opening.
+<Closing paragraph.>
+
+\end{document}
